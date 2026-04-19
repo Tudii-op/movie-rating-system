@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Avengers: Doomsday Production Officially Begins",
+    "author": "Admin",
+    "date": "2026-04-18",
+    "category": "Official",
+    "image": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=800&q=80",
+    "content": "The Russo Brothers have confirmed that principal photography for the next Avengers installment has started in London. Fans are eager to see Robert Downey Jr.'s return to the MCU as Victor Von Doom."
+  },
+  {
+    "id": 2,
+    "title": "Dune: Part Three Script Finalized by Denis Villeneuve",
+    "author": "News Editor",
+    "date": "2026-04-15",
+    "category": "Update",
+    "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
+    "content": "Following the massive success of the second chapter, the director has confirmed that the screenplay for 'Dune: Messiah' is complete. Filming is expected to begin early next year."
+  },
+  {
+    "id": 3,
+    "title": "New Animation Style Revealed for The Legend of Hei Sequel",
+    "author": "Admin",
+    "date": "2026-04-12",
+    "category": "Animation",
+    "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80",
+    "content": "Studio MT has released a teaser trailer showing a more fluid, high-frame-rate animation style for the upcoming sequel, promising a deeper look into the spirit realm."
+  },
+  {
+    "id": 4,
+    "title": "Casting Call: Live-Action Miraculous Ladybug Finds its Leads",
+    "author": "Staff",
+    "date": "2026-04-10",
+    "category": "Casting",
+    "image": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=80",
+    "content": "The long-awaited live-action adaptation has finally announced its Marinette and Adrien. The production is set to film on location in Paris this summer."
+  },
+  {
+    "id": 5,
+    "title": "System Update: MovieDB Database Reaches 1,400+ Titles",
+    "author": "tudii",
+    "date": "2026-04-01",
+    "category": "Site News",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
+    "content": "We have successfully migrated our historical data. You can now explore movies from 2010 through 2027 in our new Explore section."
+  }
+]

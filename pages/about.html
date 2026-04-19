@@ -3,9 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>About Us - MovieDB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    
+<body class="bg-gray-900 text-white font-sans">
+
+  <nav class="bg-black p-4 flex justify-between items-center">
+    <a href="../index.html" class="text-yellow-400 text-2xl font-bold">MovieRate</a>
+    <div class="space-x-4">
+      <a href="explore.html" class="hover:text-yellow-400 transition">Explore</a>
+      <a href="posts.html" class="hover:text-yellow-400 transition">Posts</a>
+      <a href="news.html" class="hover:text-yellow-400 transition">News</a>
+      <a href="about.html" class="hover:text-yellow-400 transition">About</a>
+    </div>
+  </nav>
+
+    <main class="max-w-6xl mx-auto p-6 py-20">
+        <section class="text-center mb-20">
+            <h1 class="text-6xl font-black mb-6 bg-clip-text text-transparent bg-gradient-to-r from-red-500 to-orange-400">
+                Our Mission
+            </h1>
+            <p class="text-gray-400 text-xl max-w-2xl mx-auto">
+                Building the most comprehensive open-source movie database for the Mongolian developer community.
+                Focusing on performance, modularity, and clean data.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="text-3xl font-bold mb-12 text-center">Meet the Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-red-500 transition-all group text-center">
+                    <div class="w-24 h-24 bg-red-500 rounded-full mx-auto mb-6 flex items-center justify-center text-3xl font-bold">B</div>
+                    <h3 class="text-2xl font-bold mb-2">Bat-Orshih</h3>
+                    <p class="text-red-500 font-mono text-sm mb-4">Frontend Architect</p>
+                    <p class="text-gray-400 text-sm">Responsible for the UI/UX design, Tailwind implementation, and ensuring the interface remains fast and responsive across all devices.</p>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-blue-500 transition-all group text-center">
+                    <div class="w-24 h-24 bg-blue-500 rounded-full mx-auto mb-6 flex items-center justify-center text-3xl font-bold">M</div>
+                    <h3 class="text-2xl font-bold mb-2">Manduhai</h3>
+                    <p class="text-blue-500 font-mono text-sm mb-4">Data Engineer</p>
+                    <p class="text-gray-400 text-sm">Managing the JSON structures, data scraping, and Wikipedia categorization. Manduhai ensures our 1,400+ titles are accurate and searchable.</p>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-green-500 transition-all group text-center">
+                    <div class="w-24 h-24 bg-green-500 rounded-full mx-auto mb-6 flex items-center justify-center text-3xl font-bold">B</div>
+                    <h3 class="text-2xl font-bold mb-2">Bolor-Erdene</h3>
+                    <p class="text-green-500 font-mono text-sm mb-4">Backend and API Specialist</p>
+                    <p class="text-gray-400 text-sm">Focusing on the modular JavaScript logic, search algorithms, and the integration between the JSON datas and the frontend engine.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mt-32 p-10 bg-gray-800/50 rounded-3xl border border-gray-800">
+            <h3 class="text-center text-gray-500 uppercase tracking-widest text-sm mb-8">Developed with</h3>
+            <div class="flex flex-wrap justify-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all">
+                <span class="font-bold text-xl">JavaScript ES6</span>
+                <span class="font-bold text-xl">Tailwind CSS</span>
+                <span class="font-bold text-xl">JSON DB</span>
+                <span class="font-bold text-xl">Vercel</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="p-10 text-center text-gray-600 border-t border-gray-800">
+        <p>© 2026 MovieDB Project. Created for the community.</p>
+    </footer>
+
 </body>
 </html>
