@@ -1,0 +1,92 @@
+[
+{
+"id": 1,
+"userId": 2,
+"movieId": 1,
+"content": "Inception is still mind-blowing after so many rewatches.",
+"rating": 9,
+"likes": 12,
+"createdAt": "2026-04-10"
+},
+{
+"id": 2,
+"userId": 3,
+"movieId": 3,
+"content": "Best superhero movie ever made. Joker was insane.",
+"rating": 10,
+"likes": 25,
+"createdAt": "2026-04-11"
+},
+{
+"id": 3,
+"userId": 1,
+"movieId": 2,
+"content": "Interstellar made me question everything about time.",
+"rating": 9,
+"likes": 18,
+"createdAt": "2026-04-12"
+},
+{
+"id": 4,
+"userId": 4,
+"movieId": 7,
+"content": "Titanic is emotional every single time 😭",
+"rating": 8,
+"likes": 9,
+"createdAt": "2026-04-13"
+},
+{
+"id": 5,
+"userId": 5,
+"movieId": 4,
+"content": "Endgame was epic, especially the final battle.",
+"rating": 9,
+"likes": 20,
+"createdAt": "2026-04-14"
+},
+{
+"id": 6,
+"userId": 2,
+"movieId": 8,
+"content": "The Matrix changed cinema forever.",
+"rating": 9,
+"likes": 14,
+"createdAt": "2026-04-15"
+},
+{
+"id": 7,
+"userId": 3,
+"movieId": 10,
+"content": "Gladiator is pure power and emotion.",
+"rating": 8,
+"likes": 11,
+"createdAt": "2026-04-16"
+},
+{
+"id": 8,
+"userId": 4,
+"movieId": 9,
+"content": "Forrest Gump is simple but deep.",
+"rating": 9,
+"likes": 13,
+"createdAt": "2026-04-17"
+},
+{
+"id": 9,
+"userId": 5,
+"movieId": 15,
+"content": "No Way Home was pure nostalgia.",
+"rating": 8,
+"likes": 16,
+"createdAt": "2026-04-18"
+},
+{
+"id": 10,
+"userId": 1,
+"movieId": 16,
+"content": "Dune visuals are insane. Story is slow but good.",
+"rating": 8,
+"likes": 10,
+"createdAt": "2026-04-19"
+}
+]

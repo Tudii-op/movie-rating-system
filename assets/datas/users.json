@@ -1,0 +1,42 @@
+[
+{
+"id": 1,
+"username": "tudii",
+"name": "Tugsjargal",
+"avatar": "https://i.pravatar.cc/150?img=1",
+"bio": "Frontend learner & movie lover",
+"joined": "2024-01-10"
+},
+{
+"id": 2,
+"username": "cinephile99",
+"name": "Ariunaa",
+"avatar": "https://i.pravatar.cc/150?img=5",
+"bio": "I watch everything 🎬",
+"joined": "2023-11-22"
+},
+{
+"id": 3,
+"username": "dev_guy",
+"name": "Bat-Erdene",
+"avatar": "https://i.pravatar.cc/150?img=8",
+"bio": "Coding + movies = life",
+"joined": "2024-03-05"
+},
+{
+"id": 4,
+"username": "filmqueen",
+"name": "Nomin",
+"avatar": "https://i.pravatar.cc/150?img=9",
+"bio": "Drama & romance addict",
+"joined": "2024-02-14"
+},
+{
+"id": 5,
+"username": "actionfan",
+"name": "Temuulen",
+"avatar": "https://i.pravatar.cc/150?img=12",
+"bio": "Explosions = good movie",
+"joined": "2023-12-30"
+}
+]

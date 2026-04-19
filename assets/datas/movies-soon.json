@@ -1,0 +1,55 @@
+[{
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "cast": ["Robert Downey Jr.", "Pedro Pascal", "Vanessa Kirby", "Joseph Quinn"],
+    "genres": ["Action", "Sci-Fi", "Adventure"],
+    "href": "Avengers_Doomsday",
+    "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. It is intended to be the fifth film in the Avengers franchise, featuring the return of Robert Downey Jr. as Victor von Doom.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Avengers_Doomsday_logo.png/250px-Avengers_Doomsday_logo.png",
+    "thumbnail_width": 250,
+    "thumbnail_height": 350
+  },
+  {
+    "title": "The Mandalorian and Grogu",
+    "year": 2026,
+    "cast": ["Pedro Pascal", "Sigourney Weaver", "Steve Blum"],
+    "genres": ["Sci-Fi", "Action"],
+    "href": "The_Mandalorian_and_Grogu",
+    "extract": "Directed by Jon Favreau, this film continues the journey of the Mandalorian bounty hunter Din Djarin and his apprentice Grogu as they navigate the galaxy in the wake of the Empire's fall.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/thumb/0/08/Mandalorian_and_Grogu_logo.jpg/250px-Mandalorian_and_Grogu_logo.jpg",
+    "thumbnail_width": 250,
+    "thumbnail_height": 375
+  },
+  {
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "year": 2027,
+    "cast": ["Shameik Moore", "Hailee Steinfeld", "Oscar Isaac", "Brian Tyree Henry"],
+    "genres": ["Animation", "Action", "Adventure"],
+    "href": "Spider-Man_Beyond_the_Spider-Verse",
+    "extract": "The epic conclusion to the Spider-Verse trilogy follows Miles Morales as he attempts to save his father and reconcile his destiny across the multiverse.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/be/Spider-Man_Beyond_the_Spider-Verse_poster.jpg",
+    "thumbnail_width": 250,
+    "thumbnail_height": 370
+  },
+  {
+    "title": "Shrek 5",
+    "year": 2027,
+    "cast": ["Mike Myers", "Eddie Murphy", "Cameron Diaz"],
+    "genres": ["Animation", "Comedy", "Fantasy"],
+    "href": "Shrek_5",
+    "extract": "The long-awaited fifth installment in the Shrek franchise returns to the swamp with the original cast for a brand new adventure in the kingdom of Far Far Away.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4d/Shrek_5_logo.png/250px-Shrek_5_logo.png",
+    "thumbnail_width": 250,
+    "thumbnail_height": 350
+  },
+  {
+    "title": "The Legend of Zelda",
+    "year": 2027,
+    "cast": ["TBA"],
+    "genres": ["Fantasy", "Action", "Adventure"],
+    "href": "The_Legend_of_Zelda_film",
+    "extract": "A live-action adaptation of Nintendo's iconic fantasy franchise, directed by Wes Ball. The film follows Link on his quest to protect the kingdom of Hyrule.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Legend_of_Zelda_film_logo.png/250px-Legend_of_Zelda_film_logo.png",
+    "thumbnail_width": 250,
+    "thumbnail_height": 350
+  }]
